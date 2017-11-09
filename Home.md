@@ -1,1 +1,3 @@
-Welcome to the emptyother.github.io wiki!
+# Notes
+
+* [Javascript](javascript)
