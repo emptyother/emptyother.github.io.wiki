@@ -44,10 +44,6 @@ That’s it! The apps will now be completely uninstalled and erased from your sy
 Interested readers can proceed to TechNet Blogs & Microsoft for advanced readings.
 Fra <http://www.thewindowsclub.com/erase-default-preinstalled-modern-apps-windows-8>
 
-## Disable Internet Explorer warnings
-
-[image]("images/1.png")
-
 ## How to remove a specific bundled app in Windows 10 individually
 
 Windows 10, the successor to Windows 8 and Windows 8.1, comes with several bundled Universal apps. Apps like Photos, Groove Music etc are pre-installed in every user account on your Windows 10 PC. Recently, we covered how you can get rid of all bundled apps at once. Today, we will show how to remove individual apps.
@@ -64,7 +60,7 @@ Microsoft.MicrosoftSolitaireCollection_3.2.7240.0_x64__8wekyb3d8bbwe
 
 Now run the following command:
 
-Remove-AppxPackage Microsoft.MicrosoftSolitaireCollection_3.2.7240.0_x64__8wekyb3d8bbwe
+``Remove-AppxPackage Microsoft.MicrosoftSolitaireCollection_3.2.7240.0_x64__8wekyb3d8bbwe
 
 This will remove the bundled Solitare Collection app.
 
@@ -398,9 +394,7 @@ Superfetch service improves the performance and hence it is suggested to set its
 Changing the registry value would increase the max size and it will reach the limit again and then again he may change the registry value.
 From <http://answers.microsoft.com/en-us/windows/forum/windows_7-performance/readyboot-and-superfetch/85d3f5f9-081c-49f3-affa-e9ad2aef2e03?auth=1>
 
-
 ## Deploying a customized start menu
-
 
 Updated 29/07/2015 – RTM day !!
 Today, we will review the different technologies available to manage the good old new start menu (I mean the metro part). This blog post will cover most of the available methods from “supported” to “you’re on your own” because official solutions does not fit in every use case.
