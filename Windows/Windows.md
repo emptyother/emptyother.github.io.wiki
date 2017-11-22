@@ -1,4 +1,14 @@
-# Windows
+## Delete temporary files manually
+
+You can delete the content of these folders:
+
+* "%Temp%\"
+* "%localappdata%\Microsoft\Windows\INetCache\IE\"
+* "%SystemRoot%\Downloaded Program Files\"
+
+As an administrator, you can also delete the content of these folders:
+
+* "%SystemRoot%\Temp\"
 
 ## Completely Uninstall Pre-Installed Windows Store Apps From Windows 8
 
