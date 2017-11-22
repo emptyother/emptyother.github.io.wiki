@@ -10,6 +10,8 @@ As an administrator, you can also delete the content of these folders:
 
 * "%SystemRoot%\Temp\"
 * "C:\WINDOWS\Prefetch\"
+* "%WINDIR%\Logs\"
+* "%WINDIR%\System32\LogFiles\"
 
 ## Completely Uninstall Pre-Installed Windows Store Apps From Windows 8
 
