@@ -9,6 +9,7 @@ You can delete the content of these folders:
 As an administrator, you can also delete the content of these folders:
 
 * "%SystemRoot%\Temp\"
+* "C:\WINDOWS\Prefetch\"
 
 ## Completely Uninstall Pre-Installed Windows Store Apps From Windows 8
 
