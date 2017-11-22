@@ -30,16 +30,24 @@ To completely remove and erase all default pre-installed apps, you must be sign
 ## Command to remove all the Modern Apps from your system account
 
 3. Run the following command to remove all Windows Store Apps:
-	Get-AppXProvisionedPackage -online | Remove-AppxProvisionedPackage -online
+
+    Get-AppXProvisionedPackage -online | Remove-AppxProvisionedPackage -online
+
 That’s it! Now whenever you create a new user account on your Windows 8, there will no be no pre-installed Modern apps on that account as well.
 Whenever we uninstall a Windows Store App, its status in PowerShell window is displayed as Staged. That means, the app still lies in Windows. In other words, the application is prepared to get automatic installation when a new user account is created.
 
 4. If you’d like to remove all Modern Apps for the current account only, use following command:
-	Get-AppXPackage | Remove-AppxPackage
+
+    Get-AppXPackage | Remove-AppxPackage
+
 5. In case you want to remove all Modern Apps for a specific user then add the -User part in above command, so it is:
-	Get-AppXPackage -User | Remove-AppxPackage
+
+    Get-AppXPackage -User | Remove-AppxPackage
+
 6. Finally, let us know the command to remove all Modern Apps from all the account on your Windows 8:
-	Get-AppxPackage -AllUsers | Remove-AppxPackage
+
+    Get-AppxPackage -AllUsers | Remove-AppxPackage
+
 That’s it! The apps will now be completely uninstalled and erased from your system!
 Interested readers can proceed to TechNet Blogs & Microsoft for advanced readings.
 Fra <http://www.thewindowsclub.com/erase-default-preinstalled-modern-apps-windows-8>
@@ -52,7 +60,9 @@ To remove a single app at a time from Windows 10, you need to open an elevated P
 To run it, open the Start menu (press Win key on the keyboard) and type Powershell. When it comes up in the search results, right click on it and choose "Run as administrator". Or you can also press Ctrl + Shift + Enter to open it as administrator. Opening PowerShell as administrator is important, otherwise, the commands you run will fail.
 
 First, let's see which apps you have installed in Windows 10. Type the following command:
-Get-AppxPackage -AllUsers
+
+    Get-AppxPackage -AllUsers
+
 You will get the following output:
 
 There, note the PackageFullName value for the application you want to remove. For example, let's remove the Solitare Collection app. Its full package name is as follows:
@@ -60,7 +70,7 @@ Microsoft.MicrosoftSolitaireCollection_3.2.7240.0_x64__8wekyb3d8bbwe
 
 Now run the following command:
 
-``Remove-AppxPackage Microsoft.MicrosoftSolitaireCollection_3.2.7240.0_x64__8wekyb3d8bbwe
+    Remove-AppxPackage Microsoft.MicrosoftSolitaireCollection_3.2.7240.0_x64__8wekyb3d8bbwe
 
 This will remove the bundled Solitare Collection app.
 
