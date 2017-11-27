@@ -8,5 +8,6 @@
 
 * [Windows](Windows)
 * [ExtJs](extjs)
+* [Firefox](Firefox)
 
 ## Hardware
