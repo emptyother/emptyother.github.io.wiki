@@ -1,5 +1,3 @@
-# Notes
-
 ## Languages
 
 * [Javascript](javascript)
