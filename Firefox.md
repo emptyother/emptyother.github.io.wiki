@@ -1,3 +1,12 @@
+## Add-ons
+
+* Adguard Adblocker
+* Greasemonkey
+* React Developer Tools
+* Reddit Enhancement Suite
+* Table of Contents for Github
+* Zoom Image
+
 ## About:Config
 
 key | default | recommended | Description
