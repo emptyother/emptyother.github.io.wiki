@@ -1,5 +1,3 @@
-# Google Chrome
-
 ## Remote Device debugging
 
 1. Download Android SDK here ("SDK Tools Only" section) and unzip the content.
