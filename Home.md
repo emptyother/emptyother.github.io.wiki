@@ -5,7 +5,7 @@
 ## OS
 
 * [Windows](Windows)
-* [Windows Subsystem For Linux](Windows Subsystem For Linux)
+* [Windows Subsystem For Linux](Windows-Subsystem-For-Linux)
 * [Linux](Linux)
 
 ## Software
