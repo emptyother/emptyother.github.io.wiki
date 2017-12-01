@@ -1,5 +1,3 @@
-# Windows Linux Subsystem
-
 ## Desktop
 
 https://www.reddit.com/r/Windows10/comments/4ycxaz/the_new_linux_subsystem_is_pretty_good/?depth=2
