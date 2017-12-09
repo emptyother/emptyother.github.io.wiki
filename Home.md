@@ -2,6 +2,12 @@
 
 * [Javascript](javascript)
 
+## Development
+
+* [Useful API's](Useful-APIs)
+* [LINQ](LINQ)
+* [SVG](SVG)
+
 ## OS
 
 * [Windows](Windows)
@@ -12,9 +18,17 @@
 
 * [ExtJs](extjs)
 * [Firefox](Firefox)
-
-## Development
-
-* [Useful API's](Useful-APIs)
+* [Apache2](Apache2)
+* [FFMPEG](FFMPEG)
+* [Google Chrome](Google-Chrome)
+* [MediaMonkey](MediaMonkey)
+* [Hyper-V](Hyper-V)
+* [MySQL](MySQL)
+* [npm](npm)
+* [OneDrive](OneDrive)
+* [VirtualDub](VirtualDub)
+* [Visual Studio](Visual Studio)
 
 ## Hardware
+
+* [SteelSeries](SteelSeries)
