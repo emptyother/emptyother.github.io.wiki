@@ -1,5 +1,3 @@
-# General developer tips
-
 ## Good MVC application architecture
 
 ### Server side
