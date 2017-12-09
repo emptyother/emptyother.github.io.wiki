@@ -25,7 +25,7 @@
 * [npm](npm)
 * [OneDrive](OneDrive)
 * [VirtualDub](VirtualDub)
-* [Visual Studio](Visual Studio)
+* [Visual Studio](visual-studio)
 
 ## Hardware
 
