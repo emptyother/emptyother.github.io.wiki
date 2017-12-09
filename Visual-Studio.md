@@ -32,3 +32,26 @@ This resolved the issue for me.
 
 **Solution:** EF doesnt like having two tables/objects with the same name in two different databases, even if the table isnt included in the database model. Fixed it by moving one of the database object definition (*.edmx) into another project.
 
+## Requested registry access is not allowed
+
+Source: <http://support2.microsoft.com/kb/842795>
+
+If you log on to a computer as a regular user, and if you try to use Microsoft Visual Studio .NET to create a custom event log to register events, you may receive the following error message:
+
+    An unhandled exception of type 'System.Security.SecurityException' occurred in mscorlib.dll
+    Additional information: Requested registry access is not allowed.
+
+This problem occurs because the user account that you used to log on does not have sufficient permissions. 
+
+The first time that you call the EventLog.CreateEventSource() method to create a custom event log, the custom event log entry is created under the following registry subkey:
+
+    HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Eventlog
+
+To create this subkey entry, you must have permission to write. However, the regular user account does not have permission to write. Therefore, you receive the error message that is mentioned in the "Symptoms" section.
+
+Didn't work, so here's the working solution
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\EventLog\
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\EventLog\Security
+
+La fulle rettigheter til disse nøklene for brukerne "Authenticated Users" og "Network Service". Jeg får finne ut hvem av dem som FAKTISK fungerte. Originalt så hadde Authenticated Users kun rettighet til å lese eventlog og Network Service eksisterte ikke på noen.
