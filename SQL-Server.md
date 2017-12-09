@@ -1,5 +1,3 @@
-# Microsoft SQL Server
-
 ## Validate SQL scripts
 
 Add this statement as the first line to prevent SQL Server from executing the statements.
