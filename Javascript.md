@@ -1,4 +1,4 @@
-# Javascript Error types
+## Error types
 
 ECMA-262, 3rd Edition actually specifies seven error object types. These are used by the JavaScript engine when various error conditions occur and can also be manually created:
 
