@@ -1,6 +1,6 @@
-# How to: Dramatically improve the sound of the Lumia 950 XL speaker
+## How to: Dramatically improve the sound of the Lumia 950 XL speaker
 
-![Equalizer settings](./equaliser.jpg)
+Source: <http://allaboutwindowsphone.com/features/item/21756_How_to_Dramatically_improve_th.php>
 
 | Hz     | dB     |
 |-------:|-------:|
@@ -27,12 +27,10 @@ Diving into Settings/Extras on a Lumia; (right) a drastic EQ change for the Lumi
 
 Of course, all the EQ fiddling in the world won't get a speaker more than a few percentage points up in the overall scheme of things, but every little helps, especially if, like me, you've decided that the 950 XL is the device to stick with for now, steadfastly on the Fast Insiders Ring, but keep getting put off by the tinny speaker. No longer quite as tinny, then!
 
-## Some notes:
+### Some notes:
 
 The 'preset for speakers' has no effect on the preset setting for headphones, they're kept entirely separate. So you're not going to mess up your preferred headset set-up with this tweak.
 
 I've referred to 'Lumias' above because Windows 10 Mobile, out of the box for OEMs, doesn't include a system-wide equaliser, unless I'm mistaken? Comments welcome if you can suggest other equaliser utilities - what limits do they have under Windows 10 Mobile?
 
 (Thanks to Jason Snowden for the nudge to write this up!)
-
-Source: <http://allaboutwindowsphone.com/features/item/21756_How_to_Dramatically_improve_th.php>
