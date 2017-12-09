@@ -31,3 +31,4 @@
 ## Hardware
 
 * [SteelSeries](SteelSeries)
+* [Audio experimentation](Audio-Speaker-experimentation)
