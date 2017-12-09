@@ -13,6 +13,11 @@ As an administrator, you can also delete the content of these folders:
 * "%WINDIR%\Logs\"
 * "%WINDIR%\System32\LogFiles\"
 
+In command line, you can run these commands, if you have the applications, to clean more:
+
+* nuget locals all -clear
+* npm cache clean --force
+
 ## Completely Uninstall Pre-Installed Windows Store Apps From Windows 8
 
 Windows 8 is basically focused on Modern (Metro) Apps or Windows Store apps and comes with some pre-installed Modern Apps in order to make the users get started with Windows 8. However, there are some folks, who may not have use for Modern Apps and may want to uninstall them. While one can uninstall Windows 8 apps, there is no easy way to completely remove them from your disk.
