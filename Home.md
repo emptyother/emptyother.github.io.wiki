@@ -29,6 +29,7 @@
 * [Microsoft IIS](Microsoft-IIS)
 * [SQL Server](SQL-Server)
 * [VSCode](VSCode)
+* [Powershell](Powershell)
 
 ## Hardware
 
