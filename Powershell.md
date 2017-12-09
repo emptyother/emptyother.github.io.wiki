@@ -1,5 +1,3 @@
-﻿# Using Regex
+﻿## Using Regex
 
-## Example
-
-	$yourTextualOutput | % { $_ -match '^.*\\(.*)$' | Out-Null; $matches[1] }
+    $yourTextualOutput | % { $_ -match '^.*\\(.*)$' | Out-Null; $matches[1] }
