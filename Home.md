@@ -1,9 +1,7 @@
-## Languages
-
-* [Javascript](javascript)
-
 ## Development
 
+* [Typescript](typescript)
+* [Javascript](javascript)
 * [Useful API's](Useful-APIs)
 * [LINQ](LINQ)
 * [SVG](SVG)
