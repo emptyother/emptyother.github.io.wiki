@@ -519,3 +519,10 @@ Get-Service Beep | Stop-Service -PassThru | Set-Service -StartupType Disabled
 
 From <http://superuser.com/questions/573294/how-to-disable-iritating-beeping-sound-in-powershell>
 
+## Group Policy
+
+Actual path might differ because of bad translation...
+
+Description | Path
+:----|:----
+Hide shared shortcuts from start menu | Userconfig\Administrative Templates\Start-menu and taskbar\Remove common program groups from Start menu
