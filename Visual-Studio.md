@@ -55,3 +55,18 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\EventLog\
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\EventLog\Security
 
 La fulle rettigheter til disse nøklene for brukerne "Authenticated Users" og "Network Service". Jeg får finne ut hvem av dem som FAKTISK fungerte. Originalt så hadde Authenticated Users kun rettighet til å lese eventlog og Network Service eksisterte ikke på noen.
+
+# MsBuild
+
+## Build .NET 4.7 apps
+
+Having trouble getting msbuild to build a .NET 4.7 package?
+
+1. Install dotnet 4.7
+
+    cinst dotnet4.7 -y
+
+2. Install dotnet 4.7 targeting pack from either Visual Studio installer or this package:
+
+    cinst netfx-4.7-devpack -y
+
