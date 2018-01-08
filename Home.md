@@ -7,6 +7,7 @@
 * [SVG](SVG)
 * [C#](C-Sharp)
 * [General development notes](General-development-notes)
+* [Entity Framework](Entity-Framework)
 
 ## OS
 
