@@ -29,4 +29,5 @@ If you do stuff like list.Where(a => a=1).First(), it will not query everything 
 
 If you want the values of related items, you need to include them. This also includes anything else from the same related table, so if your column have multiple references to a user table then all of them will be included even if you only specified one.
 
+    using System.Data.Entity;
     M_d_exercises.Include(e => e.Createdby)
