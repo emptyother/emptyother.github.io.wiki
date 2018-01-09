@@ -3,7 +3,6 @@
 * [Typescript](typescript)
 * [Javascript](javascript)
 * [Useful API's](Useful-APIs)
-* [LINQ](LINQ)
 * [SVG](SVG)
 * [C#](C-Sharp)
 * [Asp.NET](asp.net)
