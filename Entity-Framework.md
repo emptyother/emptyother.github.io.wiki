@@ -1,5 +1,3 @@
-See also [LINQ](linq).
-
 ## Useful class attributes
 
 Attributes | Description |
