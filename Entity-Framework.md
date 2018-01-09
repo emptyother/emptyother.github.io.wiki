@@ -2,15 +2,18 @@
 
 Attributes | Description |
 :---- | :---- |
-Column | Real column name |
+Table | The real name of the table in the database. |
 
 
 ## Useful property attributes
 
 Attributes | Description |
 :---- | :---- |
+Column | The real name of the column in the database. |
 Key | Primary key |
 ForeignKey("IdProperty") | Find the key for this value in the Property "IdProperty". |
+Required(AllowEmptyStrings=true) | Property can't be null, but it can be an empty string |
+MaxLength(i) | Max string length |
 
 ## Chain multiple LINQ queries instead of doing everything inside one query
 
