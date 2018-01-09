@@ -14,11 +14,15 @@ Enable lazy loading:
 
 ## Useful class attributes
 
+    using System.ComponentModel.DataAnnotations.Schema;
+
 Attributes | Description |
 :---- | :---- |
 `Table (str)` | The real name of the table in the database. |
 
 ## Useful property attributes
+
+    using System.ComponentModel.DataAnnotations;
 
 | Attributes | Description |
 | :---- | :---- |
