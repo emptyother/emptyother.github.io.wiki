@@ -40,3 +40,12 @@ If you want the values of related items, you need to include them. This also inc
 
     using System.Data.Entity;
     M_d_exercises.Include(e => e.Createdby)
+
+But yo can also do lazy loading instead.
+
+## Lazy loading
+
+If lazy loading is enabled, any field that has the "virtual" modifier will be loaded when you try to access it. 
+
+    [ForeignKey("D_agegroup_id")]
+    public virtual D_agegroup D_agegroup { get; set; }
