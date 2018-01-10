@@ -36,12 +36,29 @@ Attributes | Description |
 
 ## Load related entities in query
 
+**Alternative 1**:
+
 If you want the values of related items, you need to include them. This also includes anything else from the same related table, so if your column have multiple references to a user table then all of them will be included even if you only specified one.
 
     using System.Data.Entity;
     M_d_exercises.Include(e => e.Createdby)
 
-But yo can also do lazy loading instead.
+**Alternative 2**:
+
+There is also a method called `Load()`. Consider using that instead:
+
+    Context.Products.Load();
+    Context.ProductVersions.Load();
+    Context.Lines.Load();
+    Context.Employees.Load();
+    Context.MeasurementType.Load();
+    Context.Measurements.Where(m => m.MeasurementTime >= DateTime.Now.AddDays(-1)).ToList();
+
+[Source](https://stackoverflow.com/questions/19319116/include-vs-load-performance-in-entityframework).
+
+**Alternative 3**:
+
+You can do lazy loading.
 
 ## Lazy loading
 
