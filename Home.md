@@ -33,6 +33,7 @@
 * [SQL Server](SQL-Server)
 * [VSCode](VSCode)
 * [Powershell](Powershell)
+* [Spotify](Spotify)
 
 ## Hardware
 
