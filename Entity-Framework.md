@@ -2,6 +2,7 @@
 
 | Word | Meaning |
 |:---- |:----|
+| Entity | A class in entity framework. |
 | Navigation object | These properties: `public virtual ICollection<ChildItems> ChildItems { get; set; }`. |
 
 ## Tips
