@@ -22,6 +22,7 @@ Useful configs:
 * `{ autoEl: { tag: 'div', cls: 'myClass' } }` How the DOM element should look like.
 * `{ tpl: new Ext.Template("<div>{myName}</div>") }` A template for rendering this component.
 * `{ data: { myName: 'My Name' } }` If you have set a `tpl`, this object gets merged into the template.
+* `{ html: 'My text' }` If you aren't using a template and data, this just renders text directly to `this.el.dom.innerHTML`.
 
 Useful methods: 
 
@@ -31,3 +32,16 @@ Useful methods:
 * **setDisabled(bool) / enable() / disable()**
 * **update(data)**: Re-renders `this.el.dom` using this data and the template.
 
+Javascript example:
+
+	const target = document.getElementById('myTarget') as HTMLElement;
+	const g = new Ext.Component({
+		html: 'This is ExtJS body text.'
+	});
+	g.render(target);
+
+Result:
+
+	<div id="myTarget">
+		<div id="ext-comp-1018">This is ExtJS body text.</div>
+	</div>
