@@ -68,12 +68,15 @@ Result:
 
 Base class for any Ext.BoxComponent that may contain other Components.
 
-On render it does `this.items = new Ext.util.MixedCollection()`. The class has methods for adding or removing items, and uses a layout property to decide how to render the child items.
+On render it does `this.items = new Ext.util.MixedCollection()`. The class has methods for adding or removing items, and uses a layout property to decide how to render the child items. 
+
+If you are using a layout, the child items should inherit from Ext.Panel.
 
 Useful configs:
 
 * `{ layout: 'form' }` Sets a layout.
 * `{ items: [myComponent, myComponent2] }` These items will be added at render.
+* `{ defaultType: 'button' }` The default type of all child items if you are using xtypes instead of classes. Defaults to `panel`.
 
 Useful methods:
 
@@ -87,9 +90,16 @@ Useful methods:
 Example:
 
 	const g = new Ext.Container({
+		layout: 'column',
 		items: [
-			new Ext.Component({ html: 'Item 1' }),
-			new Ext.Component({ html: 'Item 2' }),
+			new Ext.Panel({
+				html: 'Item 1',
+				columnWidth: .5
+			}),
+			new Ext.Panel({
+				html: 'Item 2',
+				columnWidth: .5
+			}),
 		]
 	});
 	g.render(target);
@@ -97,9 +107,23 @@ Example:
 Result:
 
 	<div id="myTarget">
-		<div id="ext-comp-1010">
-			<div id="ext-comp-1008">Item 1</div>
-			<div id="ext-comp-1009">Item 2</div>
+		<div id="ext-comp-1028" class=" x-column-layout-ct">
+			<div class="x-column-inner" id="ext-gen29" style="width: 923px;">
+				<div id="ext-comp-1026" class=" x-panel x-column" style="width: 461px;">
+					<div class="x-panel-bwrap" id="ext-gen31">
+						<div class="x-panel-body x-panel-body-noheader" id="ext-gen32" style="width: 461px;">Item 1</div>
+					</div>
+				</div>
+				<div id="ext-comp-1027" class=" x-panel x-column" style="width: 461px;">
+					<div class="x-panel-bwrap" id="ext-gen34">
+						<div class="x-panel-body x-panel-body-noheader" id="ext-gen35" style="width: 461px;">Item 2</div>
+					</div>
+				</div>
+				<div class="x-clear" id="ext-gen30"></div>
+			</div>
 		</div>
 	</div>
 
+## Ext.Panel (extends Ext.Container)
+
+A more advanced container. The Panel has a border, a title, a top toolbar, a body, a bottom toolbar and a button/footer area. It can be collapsed, closed, or dragged.
