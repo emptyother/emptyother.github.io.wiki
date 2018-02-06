@@ -1,7 +1,7 @@
 ## Development
 
 * [Typescript](typescript)
-* [Javascript](javascript)
+* [Javascript, client and server](javascript)
 * [Useful API's](Useful-APIs)
 * [SVG](SVG)
 * [C#](C-Sharp)
