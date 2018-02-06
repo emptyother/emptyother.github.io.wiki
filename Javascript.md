@@ -4,6 +4,7 @@
 | :--- | :--- |
 | npx | Run any npm tool without installing it: `npx cowsay hi` Run locally installed commands from the command line without creating a npm script: `npm -c "parcel index.html"` |
 | nwjs | Run nodejs websites as desktop apps. In a standalone chrome browser. `nw index.html` runs the document as a server, so no blocked javascript from the `file://` protocol. |
+| svgo | Optimize SVG files. |
 | parcel-bundler | Fast, no-configuration bundler. |
 
 # Types
