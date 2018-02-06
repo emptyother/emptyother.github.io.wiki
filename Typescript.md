@@ -5,5 +5,5 @@ Typescript is Javascript. If it's not specific to the typescript compiler or the
 | Package | Description |
 | :--- | :--- |
 | dts-gen | Generate basic typescript definitions from installed node modules. |
-| nwjs | Run nodejs websites as desktop apps. In a standalone chrome browser. `nw index.html` runs the document as a server, so no blocked javascript from the `file://` protocol. |
+| ts-node | Run ts files as if they were js files in Node. | 
 | typedoc | Generate html documentation from typescript jsdoc. |
