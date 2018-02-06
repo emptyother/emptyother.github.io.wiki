@@ -1,23 +1,36 @@
+# Useful npm packages and tools
+
+| Package | Description |
+| :--- | :--- |
+| npx | Run any npm tool without installing it: `npx cowsay hi` Run locally installed commands from the command line without creating a npm script: `npm -c "parcel index.html"` |
+| parcel-bundler | Fast, no-configuration bundler. |
+
+# Types
+
 ## Error types
 
 ECMA-262, 3rd Edition actually specifies seven error object types. These are used by the JavaScript engine when various error conditions occur and can also be manually created:
 
-* __Error__ – base type for all errors. Never actually thrown by the engine.
-* __EvalError__ – thrown when an error occurs during execution of code via eval()
-* __RangeError__ – thrown when a number is outside the bounds of its range. For example, trying to create an array with -20 items (new Array(-20)). These occur rarely during normal execution.
-* __ReferenceError__ – thrown when an object is expected but not available, for instance, trying to call a method on a null reference.
-* __SyntaxError__ – thrown when the code passed into eval() has a syntax error.
-* __TypeError__ – thrown when a variable is of an unexpected type. For example, new 10 or "prop" in true.
-* __URIError__ – thrown when an incorrectly formatted URI string is passed into encodeURI, encodeURIComponent, decodeURI, or decodeURIComponent.
+| Type | Description |
+| :---- | :---- |
+| Error | base type for all errors. Never actually thrown by the engine. |
+| EvalError | thrown when an error occurs during execution of code via eval(). |
+| RangeError | thrown when a number is outside the bounds of its range. For example, trying to create an array with -20 items (new Array(-20)). These occur rarely during normal execution. |
+| ReferenceError | thrown when an object is expected but not available, for instance, trying to call a method on a null reference. |
+| SyntaxError | thrown when the code passed into eval() has a syntax error. |
+| TypeError | thrown when a variable is of an unexpected type. For example, new 10 or "prop" in true. |
+| URIError | thrown when an incorrectly formatted URI string is passed into encodeURI, encodeURIComponent, decodeURI, or decodeURIComponent. |
 
 
-## Create your own error type that inherits from Error
+### Create your own error type that inherits from Error
 
 	function MyError(message){
 		this.message = message;
 	}
 	MyError.prototype = new Error();
 	throw new MyError("Hello world!");
+
+# Storage
 
 ## Localstorage, calculate size
 
