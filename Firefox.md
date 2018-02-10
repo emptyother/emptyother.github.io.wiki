@@ -9,13 +9,31 @@
 
 ## About:Config
 
-key | default | recommended | Description
-:----|:----:|:----:|:----
-toolkit.scrollbox.verticalScrollDistance | 3 | 15 | Change arrow keys scroll speed
-mousewheel.acceleration.start | -1 | -1 | Starts scrolling accelerations after 4 scroll-wheel clicks
-mousewheel.acceleration.factor | 10 | 10 | Scroll speed after enabling scroll acceleration
-extensions.pocket.enabled | true | false | Disables the bundled Pocket sharing extension
-extensions.screenshots.disabled | false | true | Disabled the bundled screenshot extension
-mousewheel.default.delta_multiplier_y | 100 | 300 | Mouse y scrolling
+| key | default | recommended | Description |
+|:----|:----:|:----:|:----|
+| toolkit.scrollbox.verticalScrollDistance | 3 | 15 | Change arrow keys scroll speed |
+| mousewheel.acceleration.start | -1 | -1 | Starts scrolling accelerations after 4 scroll-wheel clicks |
+| mousewheel.acceleration.factor | 10 | 10 | Scroll speed after enabling scroll acceleration |
+| extensions.pocket.enabled | true | false | Disables the bundled Pocket sharing extension |
+| extensions.screenshots.disabled | false | true | Disabled the bundled screenshot extension |
+| mousewheel.default.delta_multiplier_y | 100 | 300 | Mouse y scrolling |
+| browser.ctrlTab.previews | false | true | Tab-preview on ctrl-tab |
+| browser.urlbar.clickSelectsAll | true | false | Clicking in url bar selects all text |
+| browser.urlbar.doubleClickSelectsAll | false | true | Double click in url bar selects all text |
+| findbar.modalHighlight | false | true | Adds an overlay to the page when searching for text, makes it easier to spot your results. |
+| findbar.highlightAll | false | true | Can also be enabled in the search bar, this highlights all results on the page when searching |
+| browser.tabs.loadBookmarksInTabs | false | true | Open bookmarks in tabs. |
+| browser.search.openintab | false | true | Open search in tabs. |
+
+### About:Config security settings
+
+| key | default | recommended | Description |
+|:----|:----:|:----:|:----|
+| security.mixed_content.block_display_content | false | true | Stops loading http resources on https pages |
+| network.IDN_show_punycode | false | true | Disable ASCII compatible encoding in url bar. [Source](https://www.wordfence.com/blog/2017/04/chrome-firefox-unicode-phishing/). |
+| browser.safebrowsing.downloads.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
+| browser.safebrowsing.downloads.remote.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
+| browser.safebrowsing.malware.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
+| browser.safebrowsing.phishing.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
 
 
