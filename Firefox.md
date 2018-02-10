@@ -27,6 +27,7 @@
 | layout.word_select.eat_space_to_next_word | true | false | Double clicking a word sometimes select the space next to it. |
 | reader.parse-on-load.enabled | true | ? | Disables the reading mode. Don't know if it will speed up anything. |
 | browser.search.context.loadInBackground | false | true | Launches the context menu search in a background tab. |
+| browser.backspace_action | 0 | 2 | Decides what backspace does. 0 goes back in history. 1 does a page up. 2 disables it. Useful to disable to avoid accidentally losing pages when deleting text from a textbox. Not that it really matters, Firefox remembers the page state when you press page-forward. Wish i had this in Edge. |
 
 
 ### Security settings
