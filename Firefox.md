@@ -24,6 +24,7 @@
 | findbar.highlightAll | false | true | Can also be enabled in the search bar, this highlights all results on the page when searching |
 | browser.tabs.loadBookmarksInTabs | false | true | Open bookmarks in tabs. |
 | browser.search.openintab | false | true | Open search in tabs. |
+| layout.word_select.eat_space_to_next_word | true | false | Double clicking a word sometimes select the space next to it. |
 
 ### Security settings
 
