@@ -25,7 +25,7 @@
 | browser.tabs.loadBookmarksInTabs | false | true | Open bookmarks in tabs. |
 | browser.search.openintab | false | true | Open search in tabs. |
 
-### About:Config security settings
+### Security settings
 
 | key | default | recommended | Description |
 |:----|:----:|:----:|:----|
