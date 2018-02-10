@@ -25,6 +25,9 @@
 | browser.tabs.loadBookmarksInTabs | false | true | Open bookmarks in tabs. |
 | browser.search.openintab | false | true | Open search in tabs. |
 | layout.word_select.eat_space_to_next_word | true | false | Double clicking a word sometimes select the space next to it. |
+| reader.parse-on-load.enabled | true | ? | Disables the reading mode. Don't know if it will speed up anything. |
+| browser.search.context.loadInBackground | false | true | Launches the context menu search in a background tab. |
+
 
 ### Security settings
 
@@ -36,5 +39,6 @@
 | browser.safebrowsing.downloads.remote.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
 | browser.safebrowsing.malware.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
 | browser.safebrowsing.phishing.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
+| browser.fixup.alternate.enabled | true | false | Out of the box, Firefox has a feature designed to help people mis-typing URLs in the browser bar. It’s described in detail here, but briefly, if a URL fails to resolve, Firefox trys a couple of permutations of the URL to try find what you –might have– really intended, appending a .com and/or prefixing a www. to the host name portion of the URL to see if they resolve. [Source](https://cdivilly.wordpress.com/tag/browser-fixup-alternate-enabled/). |
 
 
