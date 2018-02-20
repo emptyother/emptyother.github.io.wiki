@@ -24,6 +24,8 @@ Then close and re-open your browser to see the result.
 
 | Uri | Description |
 |:---- |:---- |
+| `place:queryType=1&tag=Sidebar&sort=8` | Tag search. |
+| `place:folder=MOBILE_BOOKMARKS&folder=UNFILED_BOOKMARKS&queryType=1&excludeQueries=1&expandQueries=0&sort=12&maxResults=20` | Reading list. |
 | `place:queryType=0&sort=8&maxResults=10` | Default: Most visited |
 | `place:folder=BOOKMARKS_MENU&folder=UNFILED_BOOKMARKS&folder=TOOLBAR&queryType=1&sort=12&excludeItemIfParentHasAnnotation=livemark%2FfeedURI&maxResults=10&excludeQueries=1` | Default: Recent |
 | `place:type=6&sort=14&maxResults=10` | Sorted by last modified |
