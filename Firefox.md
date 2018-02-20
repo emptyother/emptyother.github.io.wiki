@@ -9,7 +9,9 @@
 
 ## Live Bookmarks
 
-To create custom live bookmarks like the "recent" and "most visited", create a new bookmark.
+To create custom live bookmarks like the "recent" and "most visited", create a new bookmark and in "Address" add a "places:yourquery" string. Examples below.
+
+Then close and re-open your browser to see the result.
 
 ### Examples
 
