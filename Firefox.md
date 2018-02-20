@@ -9,11 +9,11 @@
 
 ## Live Bookmarks
 
-### Examples
-
 To create custom live bookmarks like the "recent" and "most visited", create a new bookmark.
 
-[Source](http://forums.mozillazine.org/viewtopic.php?p=3260477).
+### Examples
+
+Source: <http://forums.mozillazine.org/viewtopic.php?p=3260477>
 
 | Uri | Description |
 |:---- |:---- |
