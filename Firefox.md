@@ -9,6 +9,8 @@
 
 ## Live Bookmarks
 
+### Examples
+
 To create custom live bookmarks like the "recent" and "most visited", create a new bookmark.
 
 [Source](http://forums.mozillazine.org/viewtopic.php?p=3260477).
@@ -29,6 +31,8 @@ To create custom live bookmarks like the "recent" and "most visited", create a n
 | `place:folder=BOOKMARKS_MENU&excludeItems=1&queryType=1` | Default bookmarks menu |
 | `place:folder=UNFILED_BOOKMARKS` | Add Unfiled Bookmarks to Bookmarks Menu |
 | `queryType=1&type=7&folder=tag_folder_id` | Retreive bookmarks with specific tag (doesn't use terms, but folder id) |
+
+
 
 ## About:Config
 
