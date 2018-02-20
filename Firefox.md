@@ -9,13 +9,18 @@
 
 ## Live Bookmarks
 
-To create custom live bookmarks like the "recent" and "most visited", create a new bookmark and in "Address" add a "places:yourquery" string. Examples below.
+Live bookmarks can be used to list RSS feeds, or return a query from your bookmarks, from the database in `places.sqlite`. To create custom live bookmarks like the "recent" and "most visited", create a new bookmark and in "Address" add a `places:` and append your query string. Examples below.
 
 Then close and re-open your browser to see the result.
 
-### Examples
+### Documentation
 
-Source: <http://forums.mozillazine.org/viewtopic.php?p=3260477>
+* [Official docs](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Places_query_URIs)
+* [List of examples from MDN forums](http://forums.mozillazine.org/viewtopic.php?p=3260477)
+* [API docs for Places](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Querying)
+
+
+### Examples
 
 | Uri | Description |
 |:---- |:---- |
