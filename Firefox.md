@@ -7,6 +7,21 @@
 * Table of Contents for Github
 * Zoom Image
 
+## Live Bookmarks
+
+To create custom live bookmarks like the "recent" and "most visited", create a new bookmark.
+
+[Source](http://forums.mozillazine.org/viewtopic.php?p=3260477).
+
+| Uri | Description |
+|:---- |:---- |
+| place:queryType=0&sort=8&maxResults=10 | Default: Most visited |
+| place:folder=BOOKMARKS_MENU&folder=UNFILED_BOOKMARKS&folder=TOOLBAR&queryType=1&sort=12&excludeItemIfParentHasAnnotation=livemark%2FfeedURI&maxResults=10&excludeQueries=1 | Default: Recent |
+| place:type=6&sort=14&maxResults=10 | Sorted by last modified |
+| place:folder=UNFILED_BOOKMARKS&excludeItems=1&expandQueries=0 | Unsorted |
+| place:folder=BOOKMARKS_MENU&folder=UNFILED_BOOKMARKS&folder=TOOLBAR&queryType=1&sort=12&excludeItemIfParentHasAnnotation=livemark%2FfeedURI&maxResults=10&excludeQueries=1 | Recent bookmarks in a folder |
+
+
 ## About:Config
 
 | key | default | recommended | Description |
@@ -41,5 +56,3 @@
 | browser.safebrowsing.malware.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
 | browser.safebrowsing.phishing.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
 | browser.fixup.alternate.enabled | true | false | Out of the box, Firefox has a feature designed to help people mis-typing URLs in the browser bar. It’s described in detail here, but briefly, if a URL fails to resolve, Firefox trys a couple of permutations of the URL to try find what you –might have– really intended, appending a .com and/or prefixing a www. to the host name portion of the URL to see if they resolve. [Source](https://cdivilly.wordpress.com/tag/browser-fixup-alternate-enabled/). |
-
-
