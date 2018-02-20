@@ -20,8 +20,15 @@ To create custom live bookmarks like the "recent" and "most visited", create a n
 | `place:type=6&sort=14&maxResults=10` | Sorted by last modified |
 | `place:folder=UNFILED_BOOKMARKS&excludeItems=1&expandQueries=0` | Unsorted |
 | `place:folder=BOOKMARKS_MENU&folder=UNFILED_BOOKMARKS&folder=TOOLBAR&queryType=1&sort=12&excludeItemIfParentHasAnnotation=livemark%2FfeedURI&maxResults=10&excludeQueries=1` | Recent bookmarks in a folder |
-| `` | |
-
+| `place:beginTime=-86400000000&endTime=0&domain=mozillazine.org&terms=firefox&queryType=0` | Query for all history from last day that contains "firefox" and is from mozillazine.org domain |
+| `place:folder=4&queryType=1&group=3&terms=top&sort=1&excludeQueries=1&expandQueries=0` | Query for all bookmarks with "top" tag (broken) |
+| `place:terms=linux&folder=BOOKMARKS_MENU&folder=TOOLBAR&folder=UNFILED_BOOKMARKS&expandQueries=0&queryType=1` | Query for term "linux"(broken) |
+| `place:queryType=0&sort=8&maxResults=10&onlyBookmarked=true` | Query for most visited bookmarked items |
+| `place:folder=4&group=3&queryType=1&applyOptionsToContainers=1&sort=12&maxResults=10` | Query for items with recently used tags |
+| `place:type=0&sort=4&maxResults=10` | Default history menu |
+| `place:folder=BOOKMARKS_MENU&excludeItems=1&queryType=1` | Default bookmarks menu |
+| `place:folder=UNFILED_BOOKMARKS` | Add Unfiled Bookmarks to Bookmarks Menu |
+| `queryType=1&type=7&folder=tag_folder_id` | Retreive bookmarks with specific tag (doesn't use terms, but folder id) |
 
 ## About:Config
 
