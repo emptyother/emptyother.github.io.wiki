@@ -6,6 +6,7 @@
 | nwjs | Run nodejs websites as desktop apps. In a standalone chrome browser. `nw index.html` runs the document as a server, so no blocked javascript from the `file://` protocol. |
 | svgo | Optimize SVG files. |
 | parcel-bundler | Fast, no-configuration bundler. |
+| http-server | Fast webserver thats perfect for local testing: `npx http-server -a localhost -p 8080` |
 
 # Types
 
