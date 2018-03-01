@@ -24,6 +24,7 @@
 * [Hyper-V](Hyper-V)
 * [MediaMonkey](MediaMonkey)
 * [Microsoft IIS](Microsoft-IIS)
+* [Microsoft Office 365](Microsoft-Office-365)
 * [Microsoft OneDrive](OneDrive)
 * [Microsoft SQL Server](SQL-Server)
 * [Mozilla Firefox](Firefox)
