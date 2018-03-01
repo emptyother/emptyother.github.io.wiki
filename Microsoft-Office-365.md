@@ -5,3 +5,7 @@
 3. Open a command prompt as Administrator and using the command line, add the user to the administrators group: `net localgroup administrators AzureAD\JohnDoe /add` 
 
 Source: <https://superuser.com/questions/982336/how-do-i-add-azure-active-directory-user-to-local-administrators-group> 
+
+## Create a Skype for Business meeting without installing Skype for Business on the local machine
+
+Go to <https://sched.lync.com/>. You must install a browser plugin when opening the meeting link.
