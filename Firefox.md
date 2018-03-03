@@ -77,3 +77,8 @@ Then close and re-open your browser to see the result.
 | browser.safebrowsing.malware.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
 | browser.safebrowsing.phishing.enabled | true | ? | Firefox is sending information to Google. Do you want to? |
 | browser.fixup.alternate.enabled | true | false | Out of the box, Firefox has a feature designed to help people mis-typing URLs in the browser bar. It’s described in detail here, but briefly, if a URL fails to resolve, Firefox trys a couple of permutations of the URL to try find what you –might have– really intended, appending a .com and/or prefixing a www. to the host name portion of the URL to see if they resolve. [Source](https://cdivilly.wordpress.com/tag/browser-fixup-alternate-enabled/). |
+
+## Export Firefox Quantum passwords
+
+* Python script to export passwords from Firefox: <https://github.com/unode/firefox_decrypt>
+* Software to export passwords from Firefox: <http://www.nirsoft.net/utils/passwordfox.html>
