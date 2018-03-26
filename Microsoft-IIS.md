@@ -18,6 +18,15 @@ If you want access to the IIS metabase while running Visual Studio not as admini
 
 Source: [stackoverflow.com](https://stackoverflow.com/questions/12859891/error-unable-to-access-the-iis-metabase)
 
+## Application Pool wont start
+
+```log
+The worker process for application pool 'DefaultAppPool' encountered an error 'Cannot read configuration file
+' trying to read configuration data from file '\\?\<EMPTY>', line number '0'.
+```
+
+If you've deleted and created a new "DefaultAppPool", it will stop when trying to read the configs. Create a new AppPool that isn't named "DefaultAppPool".
+
 ## IIS and Classes
 
 ### Static Classes
