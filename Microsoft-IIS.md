@@ -9,6 +9,13 @@ Add line:
 
     <add assembly="Microsoft.VisualStudio.Web.PageInspector.Loader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
 
+## Unable to access the IIS metabase
+
+If you want access to the IIS metabase while running Visual Studio not as administrator, you need to give yourself access to these folders:
+
+* `%systemroot%\inetsrv\config`
+* `%systemroot%\inetsrv\config\Export`
+
 
 ## IIS and Classes
 
