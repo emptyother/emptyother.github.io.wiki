@@ -16,6 +16,7 @@ If you want access to the IIS metabase while running Visual Studio not as admini
 * `%systemroot%\inetsrv\config`
 * `%systemroot%\inetsrv\config\Export`
 
+Source: [stackoverflow.com](https://stackoverflow.com/questions/12859891/error-unable-to-access-the-iis-metabase)
 
 ## IIS and Classes
 
