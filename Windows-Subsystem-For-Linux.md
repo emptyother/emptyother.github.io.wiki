@@ -1,3 +1,13 @@
+## How to Set Your Default Linux Distribution
+
+To list all WSL systems installed: 
+
+    wslconfig /l
+
+To set one of them as default: 
+
+    wslconfig /setdefault Name
+
 ## Set language
 
     sudo update-locale LANG=en_US.UTF8
