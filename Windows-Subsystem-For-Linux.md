@@ -4,27 +4,9 @@
 
 Source: http://superuser.com/questions/1108090/how-do-i-change-the-language-of-the-linux-subsystem-in-windows-10-wsl
 
-## SSH server
-
-Edit /etc/ssh/sshd_config:
-
-```
-Port 60022 (or anything not 22)
-ListenAddress 0.0.0.0
-UsePrivilegeSeparation No
-AllowUsers tom
-PasswordAuthentication yes
-PermitRootLogin no (not needed, but recommended)
-```
-
-Run command:
-    service ssh --full-restart
-
-I also restarted the services in windows (SSH *).
-
 # Troubleshooting
 
-### Cannot resolve local machine name
+## Cannot resolve local machine name
 
 sudo on Windows 10 Linux subsystem cannot resolve local machine name
 
