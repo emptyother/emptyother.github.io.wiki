@@ -23,6 +23,7 @@ Chgrp | Setting group ownership.
 
 ## Useful paths in linux
 
+Path | Description
 :----|:----
 /etc/apt/sources.list.d | List of feeds for apt-get, the package manager.
 /etc/apt/trusted.gpg.d | Security sertificates for connecting to apt-get feeds.
