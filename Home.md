@@ -18,6 +18,7 @@
 ## Software
 
 * [Apache2](Apache2)
+* [awk](awk)
 * [ExtJs](extjs)
 * [FFMPEG](FFMPEG)
 * [Google Chrome](Google-Chrome)
