@@ -104,9 +104,3 @@ Can be:
 * gist:<gistid>
 * bitbucket:example/repo
 * gitlab:another/repo
-
-﻿## Export a list of your globally installed npm packages
-
-Using PowerShell:
-
-	npm ls -g --depth=0 --parseable | % { $_ -match '^.*\\(.*)$' | Out-Null; $matches[1] } | Out-File npm-packages.txt
