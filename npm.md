@@ -7,15 +7,6 @@ npm install [packagename]       | Install a single package to current project
 npm install -g [packagename]    | Installs a single package to the computer
 npm init	                    | Wizard to set up the package.json file
 
-## Useful packages
-
-Package name	  | Install scope	| Description
----               |---              |---
-express	          | proj            | Basic webserver
-electron-prebuilt |	-g              | Desktop web-app framework
-azure-storage	  | proj            | Azure Storage
-
-
 ## Useful node.js included modules
 
 Include by using require('[moduleName]');
