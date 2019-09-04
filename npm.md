@@ -18,24 +18,6 @@ http        | Very basic webserver
 url         | Url reader utility?
 util        | util.inspect(obj) is like var_dump(obj) from php.
 
-## Node modules
-
-### Node module template
-
-	<className>.js
-	var <ClassName> = function() {};
-	<ClassName>.prototype.<methodName> = function(a) { return a; };
-	module.exports = <ClassName>;
-
-How to use in other files
-
-	var <ClassName> = require('./<className>');
-	<ClassName>.<methodName>('a');  //Returns the string 'a'.
-
-Local modules are included like paths, but the file extension (.js) is optional. Node modules are included using its friendly name:
-
-	require('fs');  //Includes the node module 'fs'
-
 ## Package.json
 
 See more details here: <https://docs.npmjs.com/files/package.json>
