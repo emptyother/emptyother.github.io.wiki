@@ -1,3 +1,10 @@
+## Windows Desktop icons locations
+
+| Path |
+|----|
+| `%SystemRoot%\System32\imageres.dll` |
+| `%SystemRoot%\System32\SHELL32.dll` |
+
 ## Delete temporary files manually
 
 You can delete the content of these folders:
