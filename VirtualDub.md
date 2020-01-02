@@ -1,5 +1,4 @@
-
-# Notes for VirtualDub
+# VirtualDub
 
 ## Reading MP4 files
 
@@ -16,4 +15,5 @@ Green video output is caused by installing K-Lite Codec Pack. Uninstall it.
 
 ## Lossless output format readable by other applications
 
-Install the Lagarith encoder, its usually readable by other apps. Confirmed with Lagarith_1327.
+Install the Lagarith encoder, its usually readable by other apps. Confirmed with
+Lagarith_1327.

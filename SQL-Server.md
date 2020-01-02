@@ -1,12 +1,19 @@
+# SQL Server
+
 ## Validate SQL scripts
 
-Add this statement as the first line to prevent SQL Server from executing the statements.
+Add this statement as the first line to prevent SQL Server from executing the
+statements.
 
-	SET NOEXEC ON;
+```sql
+SET NOEXEC ON;
+```
 
 To turn it off, do
 
-	SET NOEXEC OFF;
+```sql
+SET NOEXEC OFF;
+```
 
 ## Convert INSERT statements from MySQL to SQL Server
 
@@ -20,4 +27,6 @@ To turn it off, do
 
 Example insert statement for SQL server:
 
-	INSERT INTO [mydb].[table] ([id],[name]) VALUES (121480, 'Rock Name');
+```sql
+INSERT INTO [mydb].[table] ([id],[name]) VALUES (121480, 'Rock Name');
+```

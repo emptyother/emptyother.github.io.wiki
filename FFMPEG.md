@@ -1,13 +1,19 @@
-# Convert Video With FFMPEG
+# FFMPEG
 
-## Add logo
+## Convert Video With FFMPEG
 
-	.\ffmpeg.exe -i 11085.2b.mp4 -i logo.png -filter_complex "overlay=W-w-20:20" -codec:a copy wlogo.mp4
+### Add logo
 
-## Convert and scale
+```powershell
+.\ffmpeg.exe -i 11085.2b.mp4 -i logo.png -filter_complex "overlay=W-w-20:20" -codec:a copy wlogo.mp4
+```
 
-Make sure bitrate isn't higher than the original file (downadjust the 3200000 value to whatever the original was).
+### Convert and scale
 
- 	.\ffmpeg.exe -i wlogo.mp4 -c:v libx264 -b:v 1600000 -vf scale=1280:-1 .\HD\11085.2b.mp4 -movflags faststart
-	.\ffmpeg.exe -i wlogo.mp4 -c:v libx264 -b:v 600000 -vf scale=480:-1 .\480p\11085.2b.mp4 -movflags faststart
+Make sure bitrate isn't higher than the original file (downadjust the 3200000
+value to whatever the original was).
 
+```powershell
+.\ffmpeg.exe -i wlogo.mp4 -c:v libx264 -b:v 1600000 -vf scale=1280:-1 .\HD\11085.2b.mp4 -movflags faststart
+.\ffmpeg.exe -i wlogo.mp4 -c:v libx264 -b:v 600000 -vf scale=480:-1 .\480p\11085.2b.mp4 -movflags faststart
+```
