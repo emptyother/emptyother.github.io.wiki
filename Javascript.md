@@ -9,6 +9,25 @@
 | svgo           | Optimize SVG files.                                                                                                                                                       |
 | parcel-bundler | Fast, no-configuration bundler.                                                                                                                                           |
 | http-server    | Webserver thats perfect for local testing: `npx http-server -a localhost -p 8080`                                                                                         |
+| live-server | Webserver with live reload: Refreshes itself when you modify files. **Drawback**: Uses `=` before values in the command line argument, which I always forget. `npx live-server --port=80` |
+
+# Node modules
+
+## Node module template
+
+	<className>.js
+	var <ClassName> = function() {};
+	<ClassName>.prototype.<methodName> = function(a) { return a; };
+	module.exports = <ClassName>;
+
+How to use in other files
+
+	var <ClassName> = require('./<className>');
+	<ClassName>.<methodName>('a');  //Returns the string 'a'.
+
+Local modules are included like paths, but the file extension (.js) is optional. Node modules are included using its friendly name:
+
+	require('fs');  //Includes the node module 'fs'
 
 ## Types
 

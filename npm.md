@@ -9,14 +9,11 @@
 | npm install -g [packagename] | Installs a single package to the computer         |
 | npm init                     | Wizard to set up the package.json file            |
 
-## Useful packages
-
 | Package name      | Install scope | Description               |
 | ----------------- | ------------- | ------------------------- |
 | express           | proj          | Basic webserver           |
 | electron-prebuilt | -g            | Desktop web-app framework |
 | azure-storage     | proj          | Azure Storage             |
-
 ## Useful node.js included modules
 
 Include by using require('[moduleName]');
@@ -28,25 +25,15 @@ Include by using require('[moduleName]');
 | url         | Url reader utility?                               |
 | util        | util.inspect(obj) is like var_dump(obj) from php. |
 
-## Node modules
-
-### Node module template
-
     <className>.js
     var <ClassName> = function() {};
     <ClassName>.prototype.<methodName> = function(a) { return a; };
     module.exports = <ClassName>;
-
-How to use in other files
-
     var <ClassName> = require('./<className>');
     <ClassName>.<methodName>('a');  //Returns the string 'a'.
-
 Local modules are included like paths, but the file extension (.js) is optional.
 Node modules are included using its friendly name:
-
     require('fs');  //Includes the node module 'fs'
-
 ## Package.json
 
 See more details here: <https://docs.npmjs.com/files/package.json>
@@ -134,10 +121,6 @@ Can be:
 - gist:(gistid)
 - bitbucket:example/repo
 - gitlab:another/repo
-
-## Export a list of your globally installed npm packages
-
-Using PowerShell:
 
 ```powershell
 npm ls -g --depth=0 --parseable | % { $_ -match '^.*\\(.*)$' | Out-Null; $matches[1] } | Out-File npm-packages.txt

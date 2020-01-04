@@ -6,7 +6,7 @@
 - [C#](C-Sharp)
 - [Entity Framework](Entity-Framework)
 - [General development notes](General-development-notes)
-- [Javascript, client and server](javascript)
+* [Javascript and Nodejs](javascript)
 - [SVG](SVG)
 - [Typescript](typescript)
 - [Useful API's](Useful-APIs)
